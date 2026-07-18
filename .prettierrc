@@ -1,12 +1,15 @@
 {
   "printWidth": 100,
+  "tabWidth": 2,
   "singleQuote": true,
+  "semi": true,
+  "trailingComma": "all",
+  "bracketSpacing": true,
+  "arrowParens": "always",
   "overrides": [
     {
       "files": "*.html",
-      "options": {
-        "parser": "angular"
-      }
+      "options": { "parser": "angular" }
     }
   ]
 }
