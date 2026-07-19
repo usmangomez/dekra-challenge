@@ -1,1 +1,25 @@
-<p>navbar works!</p>
+<div class="navbar">
+
+  <div class="content">
+
+    <button class="btn-default mobile-button" (click)="handleMobileMenuClick(true)">
+      <mat-icon>menu</mat-icon>
+    </button>
+
+    <span class="title">DekraChallenge</span>
+
+    @if(isMobileMenuExpanded()) {
+      <app-mobile-menu (menuClose)="handleMobileMenuClick($event)" (itemSelected)="handleNavigationClick($event)" />
+    }
+
+    <div class="desktop-menu">
+      <ul>
+        <li>
+          <button class="btn-default" (click)="handleNavigationClick('users')">Users</button>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+</div>

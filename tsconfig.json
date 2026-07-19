@@ -14,7 +14,8 @@
     "target": "ES2022",
     "module": "preserve",
     "paths": {
-      "users": ["./dist/users"]
+      "users": ["./projects/users/src/public-api.ts"],
+      "users/*": ["./projects/users/src/*"]
     }
   },
   "angularCompilerOptions": {

@@ -1,0 +1,38 @@
+.mobile-menu {
+  position: absolute;
+  background: var(--mat-sys-primary);
+  color: white;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  padding: 2rem;
+  font-size: 2rem;
+
+  .close-button {
+    display: flex;
+    justify-content: end;
+  }
+
+  ul {
+    list-style: none;
+
+    li {
+      button {
+        font-size: 2rem;
+      }
+    }
+  }
+}
+
+.fade-in  { animation: fade-in  300ms ease-out; }
+.fade-out { animation: fade-out 250ms ease-in;  }
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateX(-100%); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes fade-out {
+  from { opacity: 1; transform: translateX(0); }
+  to   { opacity: 0; transform: translateX(-100%); }
+}

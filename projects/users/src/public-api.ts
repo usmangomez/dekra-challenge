@@ -2,4 +2,4 @@
  * Public API Surface of users
  */
 
-export * from './lib/users';
+export * from './lib/users.routes';
