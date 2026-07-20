@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'lib-users',
-  imports: [],
-  template: ` <p>users works!</p> `,
-  styles: ``,
+  imports: [RouterOutlet],
+  template: `<router-outlet />`,
 })
 export class Users {}
