@@ -6,7 +6,11 @@
 @if (userStore.loading()) {
   <mat-spinner />
 } @else if (userStore.isEmpty()) {
-  <p>No hay usuarios.</p>
+  <p>No users found.</p>
 } @else {
-  <lib-table-user-list [usersData]="userStore.entities()" />
+  <lib-table-user-list
+    [usersData]="userStore.entities()"
+    (edit)="openEditUserModal($event)"
+    (remove)="confirmRemoveUser($event)"
+  />
 }

@@ -1,13 +1,6 @@
 {
   "users": [
     {
-      "id": "1",
-      "name": "Ada",
-      "lastName": "Lovelace",
-      "email": "ada@example.com",
-      "role": "admin"
-    },
-    {
       "id": "2",
       "name": "Alan",
       "lastName": "Duran",

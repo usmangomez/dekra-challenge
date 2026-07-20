@@ -1,9 +1,10 @@
-<h2 mat-dialog-title>Nuevo usuario</h2>
+<h2 mat-dialog-title>{{ title }}</h2>
 
 <mat-dialog-content>
   <lib-dynamic-form
     [fields]="fields"
-    submitLabel="Crear"
+    [initialValue]="user ?? {}"
+    [submitLabel]="submitLabel"
     (formSubmit)="onSubmit($event)"
     (formCancel)="dialogRef.close()"
   />

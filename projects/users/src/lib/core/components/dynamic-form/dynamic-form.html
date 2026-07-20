@@ -14,15 +14,15 @@
       }
 
       @if (form.get(field.name)?.hasError('required')) {
-        <mat-error>{{ field.label }} es obligatorio.</mat-error>
+        <mat-error>{{ field.label }} is required.</mat-error>
       } @else if (form.get(field.name)?.hasError('email')) {
-        <mat-error>Introduce un email válido.</mat-error>
+        <mat-error>Enter a valid email.</mat-error>
       }
     </mat-form-field>
   }
 
   <div class="dynamic-form-actions">
-    <button mat-stroked-button type="button" (click)="formCancel.emit()">Cancelar</button>
+    <button mat-stroked-button type="button" (click)="formCancel.emit()">Cancel</button>
     <button mat-flat-button color="primary" type="submit">{{ submitLabel() }}</button>
   </div>
 </form>

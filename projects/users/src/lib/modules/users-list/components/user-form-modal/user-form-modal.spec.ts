@@ -3,15 +3,15 @@ import { provideHttpClient } from '@angular/common/http';
 import { MatDialogRef } from '@angular/material/dialog';
 import { USERS_CONFIG } from 'users/lib/user.config';
 
-import { CreateUserModal } from './create-user-modal';
+import { UserFormModal } from './user-form-modal';
 
-describe('CreateUserModal', () => {
-  let component: CreateUserModal;
-  let fixture: ComponentFixture<CreateUserModal>;
+describe('UserFormModal', () => {
+  let component: UserFormModal;
+  let fixture: ComponentFixture<UserFormModal>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [CreateUserModal],
+      imports: [UserFormModal],
       providers: [
         provideHttpClient(),
         { provide: USERS_CONFIG, useValue: { apiUrl: 'http://localhost' } },
@@ -19,7 +19,7 @@ describe('CreateUserModal', () => {
       ],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(CreateUserModal);
+    fixture = TestBed.createComponent(UserFormModal);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

@@ -1,4 +1,6 @@
-import { Component, effect, input, viewChild } from '@angular/core';
+import { Component, effect, input, output, viewChild } from '@angular/core';
+import { MatIconButton } from '@angular/material/button';
+import { MatIcon } from '@angular/material/icon';
 import {
   MatCell,
   MatCellDef,
@@ -15,13 +17,6 @@ import {
 import { MatPaginator } from '@angular/material/paginator';
 import { User } from 'users/lib/core/models/user';
 
-interface PeriodicElement {
-  name: string;
-  lastName: string;
-  email: string;
-  role: string;
-}
-
 @Component({
   selector: 'lib-table-user-list',
   imports: [
@@ -31,6 +26,8 @@ interface PeriodicElement {
     MatHeaderCell,
     MatHeaderRow,
     MatHeaderRowDef,
+    MatIcon,
+    MatIconButton,
     MatPaginator,
     MatRow,
     MatRowDef,
@@ -41,12 +38,15 @@ interface PeriodicElement {
   styleUrl: './table-user-list.css',
 })
 export class TableUserList {
-  displayedColumns: string[] = ['name', 'lastName', 'email', 'role'];
-  dataSource = new MatTableDataSource<PeriodicElement>(null);
+  displayedColumns: string[] = ['name', 'lastName', 'email', 'role', 'actions'];
+  dataSource = new MatTableDataSource<User>(null);
 
   paginator = viewChild<MatPaginator>('paginator');
 
   usersData = input<User[]>();
+
+  edit = output<User>();
+  remove = output<User>();
 
   constructor() {
     effect(() => {

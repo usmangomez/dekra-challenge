@@ -24,7 +24,8 @@ import { FormFieldConfig } from 'users/lib/core/models/form-field';
 })
 export class DynamicForm implements OnInit {
   fields = input.required<FormFieldConfig[]>();
-  submitLabel = input('Guardar');
+  submitLabel = input('Save');
+  initialValue = input<Record<string, string>>({});
 
   formSubmit = output<Record<string, string>>();
   formCancel = output<void>();
@@ -33,9 +34,10 @@ export class DynamicForm implements OnInit {
   form!: FormGroup;
 
   ngOnInit(): void {
+    const initialValue = this.initialValue();
     const controls: Record<string, unknown> = {};
     for (const field of this.fields()) {
-      controls[field.name] = this.fb.control('', field.validators ?? []);
+      controls[field.name] = this.fb.control(initialValue[field.name] ?? '', field.validators ?? []);
     }
     this.form = this.fb.group(controls);
   }

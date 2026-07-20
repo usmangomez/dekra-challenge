@@ -2,3 +2,7 @@
   overflow-x: auto;
   overflow-y: hidden;
 }
+
+.mat-column-actions {
+  width: 115px !important;
+}
