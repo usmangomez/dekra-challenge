@@ -1,4 +1,11 @@
-.table-content {
-  overflow-x: auto;
-  overflow-y: hidden;
+.users-list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.users-list-header h1 {
+  margin: 0;
 }

@@ -1,0 +1,28 @@
+<form class="dynamic-form" [formGroup]="form" (ngSubmit)="onSubmit()">
+  @for (field of fields(); track field.name) {
+    <mat-form-field appearance="outline" class="dynamic-form-field">
+      <mat-label>{{ field.label }}</mat-label>
+
+      @if (field.type === 'select') {
+        <mat-select [formControlName]="field.name">
+          @for (option of field.options; track option.value) {
+            <mat-option [value]="option.value">{{ option.label }}</mat-option>
+          }
+        </mat-select>
+      } @else {
+        <input matInput [type]="field.type" [formControlName]="field.name" />
+      }
+
+      @if (form.get(field.name)?.hasError('required')) {
+        <mat-error>{{ field.label }} es obligatorio.</mat-error>
+      } @else if (form.get(field.name)?.hasError('email')) {
+        <mat-error>Introduce un email válido.</mat-error>
+      }
+    </mat-form-field>
+  }
+
+  <div class="dynamic-form-actions">
+    <button mat-stroked-button type="button" (click)="formCancel.emit()">Cancelar</button>
+    <button mat-flat-button color="primary" type="submit">{{ submitLabel() }}</button>
+  </div>
+</form>

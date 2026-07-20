@@ -1,3 +1,8 @@
+<div class="users-list-header">
+  <h1>Users</h1>
+  <button mat-flat-button color="primary" (click)="openCreateUserModal()">New user</button>
+</div>
+
 @if (userStore.loading()) {
   <mat-spinner />
 } @else if (userStore.isEmpty()) {

@@ -1,16 +1,96 @@
 {
   "users": [
-    { "id": "1", "name": "Ada", "lastName": "Lovelace", "email": "ada@example.com", "role": "admin" },
-    { "id": "2", "name": "Alan", "lastName": "Duran", "email": "alan@example.com", "role": "user" },
-    { "id": "3", "name": "Grace", "lastName": "Hopper", "email": "grace@example.com", "role": "admin" },
-    { "id": "4", "name": "Linus", "lastName": "Torvalds", "email": "linus@example.com", "role": "user" },
-    { "id": "5", "name": "Margaret", "lastName": "Hamilton", "email": "margaret@example.com", "role": "admin" },
-    { "id": "6", "name": "Dennis", "lastName": "Ritchie", "email": "dennis@example.com", "role": "user" },
-    { "id": "7", "name": "Barbara", "lastName": "Liskov", "email": "barbara@example.com", "role": "user" },
-    { "id": "8", "name": "Donald", "lastName": "Knuth", "email": "donald@example.com", "role": "user" },
-    { "id": "9", "name": "Katherine", "lastName": "Johnson", "email": "katherine@example.com", "role": "admin" },
-    { "id": "10", "name": "Tim", "lastName": "Berners-Lee", "email": "tim@example.com", "role": "user" },
-    { "id": "11", "name": "Radia", "lastName": "Perlman", "email": "radia@example.com", "role": "user" },
-    { "id": "12", "name": "Guido", "lastName": "van Rossum", "email": "guido@example.com", "role": "user" }
-  ]
+    {
+      "id": "1",
+      "name": "Ada",
+      "lastName": "Lovelace",
+      "email": "ada@example.com",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Alan",
+      "lastName": "Duran",
+      "email": "alan@example.com",
+      "role": "user"
+    },
+    {
+      "id": "3",
+      "name": "Grace",
+      "lastName": "Hopper",
+      "email": "grace@example.com",
+      "role": "admin"
+    },
+    {
+      "id": "4",
+      "name": "Linus",
+      "lastName": "Torvalds",
+      "email": "linus@example.com",
+      "role": "user"
+    },
+    {
+      "id": "5",
+      "name": "Margaret",
+      "lastName": "Hamilton",
+      "email": "margaret@example.com",
+      "role": "admin"
+    },
+    {
+      "id": "6",
+      "name": "Dennis",
+      "lastName": "Ritchie",
+      "email": "dennis@example.com",
+      "role": "user"
+    },
+    {
+      "id": "7",
+      "name": "Barbara",
+      "lastName": "Liskov",
+      "email": "barbara@example.com",
+      "role": "user"
+    },
+    {
+      "id": "8",
+      "name": "Donald",
+      "lastName": "Knuth",
+      "email": "donald@example.com",
+      "role": "user"
+    },
+    {
+      "id": "9",
+      "name": "Katherine",
+      "lastName": "Johnson",
+      "email": "katherine@example.com",
+      "role": "admin"
+    },
+    {
+      "id": "10",
+      "name": "Tim",
+      "lastName": "Berners-Lee",
+      "email": "tim@example.com",
+      "role": "user"
+    },
+    {
+      "id": "11",
+      "name": "Radia",
+      "lastName": "Perlman",
+      "email": "radia@example.com",
+      "role": "user"
+    },
+    {
+      "id": "12",
+      "name": "Guido",
+      "lastName": "van Rossum",
+      "email": "guido@example.com",
+      "role": "user"
+    },
+    {
+      "name": "test",
+      "lastName": "test",
+      "email": "asdasd@asdasd.com",
+      "role": "user",
+      "id": "qDerIxIE7OY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
